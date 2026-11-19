@@ -1,0 +1,141 @@
+{
+  "images": 12,
+  "dimensions": "1080x1350",
+  "aspect_ratio": "4:5",
+  "files": [
+    {
+      "filename": "01_cover.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "2c7a171ae5951e143da99142faf089cb599aed760228264f07c80e150d993af8",
+      "dialogue_exact": true,
+      "number": "01/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/01_cover.png"
+    },
+    {
+      "filename": "02_story_01.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "f1e27c7f3c10377a431e76067ae9718dffb7cc93d1f8c4c10a9b972cd89fb908",
+      "dialogue_exact": true,
+      "number": "02/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/02_story_01.png"
+    },
+    {
+      "filename": "03_story_02.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "82e961dfa1802b9692c22c49cd620df0bbbffc40fe63b301ad8f01db05a4c0e0",
+      "dialogue_exact": true,
+      "number": "03/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/03_story_02.png"
+    },
+    {
+      "filename": "04_story_03.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "74ea59061a8e5df712a0d7fe8f98a7fae45c9dfa03903938f6489ae36702f6c7",
+      "dialogue_exact": true,
+      "number": "04/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/04_story_03.png"
+    },
+    {
+      "filename": "05_story_04.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "8b7622790e45c259f9e7345518e274f70865279c9067e9189f07db05ff15857e",
+      "dialogue_exact": true,
+      "number": "05/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/05_story_04.png"
+    },
+    {
+      "filename": "06_story_05.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "71abac78b8807ddcb7ff89f9a4c468e24ea790412d08b989183dcc138844fdfe",
+      "dialogue_exact": true,
+      "number": "06/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/06_story_05.png"
+    },
+    {
+      "filename": "07_story_06.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "835f3615e08da31c3640c6353958d699091a75780bc62a114f7b173175494fb9",
+      "dialogue_exact": true,
+      "number": "07/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/07_story_06.png"
+    },
+    {
+      "filename": "08_story_07.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "d383d5df90c20bac9e1d5955eb318395dc759fa03541a7e57072fda261101f0b",
+      "dialogue_exact": true,
+      "number": "08/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/08_story_07.png"
+    },
+    {
+      "filename": "09_story_08.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "662a80fcf5250932caae29cdad06d8111df8d01fac2be45824c9317e768257fe",
+      "dialogue_exact": true,
+      "number": "09/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/09_story_08.png"
+    },
+    {
+      "filename": "10_story_09.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "486fb0cddfea0eef808b40311606edf97e36e00ed8a6bfb85a565451acc919e9",
+      "dialogue_exact": true,
+      "number": "10/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/10_story_09.png"
+    },
+    {
+      "filename": "11_story_10.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "afc211477246d93cc441a505be5c6c27b4b9924fe7bef8defc613b93b1a99e0c",
+      "dialogue_exact": true,
+      "number": "11/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/11_story_10.png"
+    },
+    {
+      "filename": "12_story_11.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "sha256": "2ce049406293998ce38017647a33f7b8438136d0691d33ec164ee504e97ab9df",
+      "dialogue_exact": true,
+      "number": "12/12",
+      "url": "https://raw.githubusercontent.com/noboru12164649-beep/SNS-/main/manga/009-hobbies-feed-2026-11-19/images/12_story_11.png"
+    }
+  ],
+  "checks": [
+    "全12枚のPNGを正常にデコード",
+    "全画像1080×1350px",
+    "表紙1枚＋本編11枚",
+    "タイトル・全21セリフの文言を原稿と照合",
+    "改行後の文字列が指定セリフと完全一致",
+    "文字の左右60px以上の余白を確認",
+    "セリフ48px以上",
+    "01/12〜12/12の順序",
+    "表紙に吹き出し・CTAなし",
+    "指定CTAは最終画像のみ",
+    "人物・衣装・座席・吹き出しの話者を一覧で目視確認",
+    "360px幅で可読性を目視確認"
+  ]
+}
